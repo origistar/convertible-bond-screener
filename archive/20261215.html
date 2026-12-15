@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>可转债双低筛选 · 20261215</title>
+<style>
+:root{--bg:#f2f2f7;--card:#fff;--fg:#1c1c1e;--dim:#8e8e93;--line:#e5e5ea;
+--ok:#34c759;--warn:#ff9f0a;--risk:#ff3b30;--blue:#0a84ff;}
+@media(prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--fg:#f2f2f7;--dim:#8e8e93;--line:#2c2c2e;}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro","PingFang SC","Microsoft YaHei",sans-serif;
+background:var(--bg);color:var(--fg);padding:16px;max-width:720px;margin:0 auto;-webkit-font-smoothing:antialiased}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+h1{font-size:20px;font-weight:700}
+h2{font-size:15px;margin-bottom:10px;font-weight:700}
+h3{font-size:13px;font-weight:700;margin:14px 0 6px;color:var(--fg)}
+.date{color:var(--dim);font-size:13px}
+.badge{padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600}
+.badge.ok{background:rgba(52,199,89,.15);color:var(--ok)}
+.badge.risk{background:rgba(255,59,48,.15);color:var(--risk)}
+.verdict{background:var(--card);border-radius:14px;padding:14px 16px;margin-bottom:14px;
+font-size:15px;font-weight:600;border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}
+.card{background:var(--card);border-radius:14px;padding:12px;text-align:center;border:1px solid var(--line)}
+.card .k{font-size:12px;color:var(--dim);margin-bottom:6px}
+.card .v{font-size:19px;font-weight:700}
+.section{background:var(--card);border-radius:14px;padding:14px 16px;margin-bottom:16px;border:1px solid var(--line)}
+.guide{font-size:13px;line-height:1.7;color:var(--fg)}
+.guide ul{margin:8px 0 0 18px;color:var(--dim)}
+.guide li{margin-bottom:5px}
+.guide strong{color:var(--fg)}
+.action{border-radius:12px;padding:12px 14px;margin-top:10px;font-size:13px;line-height:1.6}
+.action.ok{background:rgba(52,199,89,.08)}
+.action.risk{background:rgba(255,59,48,.08)}
+.action strong{color:var(--fg)}
+.metric{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed var(--line);font-size:13px}
+.metric .mk{color:var(--dim)}
+.metric .mv{color:var(--fg);font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:8px 6px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:600;font-size:12px}
+.th-num{text-align:right}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.tag-warn{color:var(--warn);font-weight:600}
+.tag-dim{color:var(--dim)}
+.spark{margin-top:8px}
+.spark .lab{font-size:11px;color:var(--dim);margin:8px 0 2px}
+.note{font-size:12px;color:var(--dim);margin:8px 0 12px;line-height:1.5}
+.sub{font-size:12px;color:var(--dim);margin:-6px 0 10px;line-height:1.5}
+footer{color:var(--dim);font-size:11px;text-align:center;margin-top:20px;line-height:1.6}
+</style></head><body>
+<header><h1>可转债双低筛选</h1><span class="date">20261215</span></header>
+<div class="badge ok">✅ 可关注</div>
+<div class="verdict" style="margin-top:12px">估值偏高 —— 谨慎、控仓位</div>
+<div class="grid"><div class='card'><div class='k'>可交易转债</div><div class='v'>291</div></div><div class='card'><div class='k'>价格中位数</div><div class='v'>126.02</div></div><div class='card'><div class='k'>双低值中位数</div><div class='v'>191.96</div></div><div class='card'><div class='k'>双低<130数量</div><div class='v'>15</div></div><div class='card'><div class='k'>强赎关注区</div><div class='v'>112</div></div><div class='card'><div class='k'>空仓信号</div><div class='v'>未触发</div></div></div>
+
+<div class="section"><h2>今日结论与操作建议</h2>
+<p class="note">历史存档快照 · 20261215 · <a href='../index.html'>← 返回最新页</a></p>
+<div class="action ok">市场处于可操作区间，可结合仓位从「安全双低候选」中挑选标的，但仍需单只独立判断风险。</div>
+</div>
+
+<div class="section"><h2>筛选规则与指标说明</h2>
+<div class="guide">
+<h3>一、两个核心区域</h3>
+<ul>
+<li><strong>安全双低候选</strong>：评级 ≥ AA-、发行规模 2~30 亿、价格 ≤ 130 元，再按双低值由小到大排序。这是本策略的潜在买入观察池。</li>
+<li><strong>强赎关注区</strong>：价格 ≥ 130 元的高价债集合。它们股性强、波动大、触发强赎概率高，<strong>不是买入清单</strong>，仅作风险警示。</li>
+</ul>
+<h3>二、常用指标</h3>
+<div class="metric"><span class="mk">价格</span><span class="mv">可转债的市场价格</span></div>
+<div class="metric"><span class="mk">溢价率</span><span class="mv">转股溢价率 = (债价/转股价值 - 1) × 100%，越低股性越强</span></div>
+<div class="metric"><span class="mk">双低值</span><span class="mv">价格 + 溢价率 × 100，越小越符合「债底安全 + 股性不差」</span></div>
+<div class="metric"><span class="mk">评级</span><span class="mv">发债主体信用评级，AAA 最安全，A 及以下风险上升</span></div>
+<div class="metric"><span class="mk">规模(亿)</span><span class="mv">实际发行规模；过小易被炒作，过大弹性弱</span></div>
+<div class="metric"><span class="mk">债底 / 偏贵</span><span class="mv">债底=剩余本息锚；价格超过「买入上限（债底×1.05）」标为偏贵</span></div>
+<h3>三、空仓信号</h3>
+<ul>
+<li>当「双低值 &lt; 130」的安全候选少于 15 只时，触发<strong>空仓观望</strong>。</li>
+<li>含义：市场整体的债价和溢价率都很高，双低策略暂时失效，不硬买。</li>
+</ul>
+</div></div>
+
+<div class="section"><h2>估值水位趋势</h2>
+<div class="spark"><div class="lab">价格中位数</div><svg viewBox="0 0 300 60" width="100%" height="60" preserveAspectRatio="none"><polyline fill="none" stroke="#ff9f0a" stroke-width="2" points="8.0,23.0 10.8,25.1 13.7,25.2 16.5,25.0 19.4,25.0 22.2,25.0 25.0,25.9 27.9,23.3 30.7,22.6 33.6,21.0 36.4,21.0 39.2,21.0 42.1,22.7 44.9,22.8 47.8,24.1 50.6,17.9 53.4,26.1 56.3,26.1 59.1,26.1 62.0,26.5 64.8,25.6 67.6,26.8 70.5,29.1 73.3,29.6 76.2,29.6 79.0,29.6 81.8,28.4 84.7,29.7 87.5,28.9 90.4,29.4 93.2,27.8 96.0,27.8 98.9,27.8 101.7,27.5 104.6,27.9 107.4,21.2 110.2,32.5 113.1,32.5 115.9,32.7 118.8,8.0 121.6,32.1 124.4,32.1 127.3,23.6 130.1,32.1 133.0,24.4 135.8,36.6 138.6,35.4 141.5,38.8 144.3,43.1 147.2,34.4 150.0,23.3 152.8,41.7 155.7,40.0 158.5,38.4 161.4,38.5 164.2,40.9 167.0,35.0 169.9,35.0 172.7,35.3 175.6,37.0 178.4,27.5 181.2,41.3 184.1,36.1 186.9,32.9 189.8,35.0 192.6,35.0 195.4,35.0 198.3,34.5 201.1,32.3 204.0,19.9 206.8,33.7 209.6,38.0 212.5,38.0 215.3,38.0 218.2,44.3 221.0,43.4 223.8,43.0 226.7,48.6 229.5,51.3 232.4,51.3 235.2,51.3 238.0,26.9 240.9,50.9 243.7,52.0 246.6,42.6 249.4,42.6 252.2,42.6 255.1,39.4 257.9,38.9 260.8,39.4 263.6,43.7 266.4,43.7 269.3,43.7 272.1,42.0 275.0,39.8 277.8,39.3 280.6,34.0 283.5,39.9 286.3,39.9 289.2,39.6 292.0,41.8"/></svg></div>
+<div class="spark"><div class="lab">双低&lt;130 标的数量</div><svg viewBox="0 0 300 60" width="100%" height="60" preserveAspectRatio="none"><polyline fill="none" stroke="#0a84ff" stroke-width="2" points="8.0,40.3 10.8,40.3 13.7,40.3 16.5,40.3 19.4,40.3 22.2,40.3 25.0,40.3 27.9,40.3 30.7,40.3 33.6,40.3 36.4,40.3 39.2,40.3 42.1,40.3 44.9,40.3 47.8,40.3 50.6,46.1 53.4,40.3 56.3,40.3 59.1,40.3 62.0,40.3 64.8,40.3 67.6,40.3 70.5,40.3 73.3,40.3 76.2,40.3 79.0,40.3 81.8,40.3 84.7,40.3 87.5,40.3 90.4,40.3 93.2,40.3 96.0,40.3 98.9,40.3 101.7,43.2 104.6,40.3 107.4,46.1 110.2,34.4 113.1,34.4 115.9,37.3 118.8,52.0 121.6,37.3 124.4,37.3 127.3,49.1 130.1,37.3 133.0,49.1 135.8,37.3 138.6,34.4 141.5,34.4 144.3,31.5 147.2,46.1 150.0,52.0 152.8,34.4 155.7,34.4 158.5,37.3 161.4,37.3 164.2,40.3 167.0,43.2 169.9,43.2 172.7,37.3 175.6,37.3 178.4,46.1 181.2,28.5 184.1,28.5 186.9,25.6 189.8,28.5 192.6,28.5 195.4,28.5 198.3,28.5 201.1,28.5 204.0,49.1 206.8,31.5 209.6,28.5 212.5,28.5 215.3,28.5 218.2,19.7 221.0,19.7 223.8,19.7 226.7,13.9 229.5,22.7 232.4,22.7 235.2,22.7 238.0,52.0 240.9,19.7 243.7,16.8 246.6,25.6 249.4,25.6 252.2,25.6 255.1,19.7 257.9,16.8 260.8,16.8 263.6,13.9 266.4,13.9 269.3,13.9 272.1,13.9 275.0,13.9 277.8,16.8 280.6,40.3 283.5,13.9 286.3,13.9 289.2,13.9 292.0,8.0"/></svg></div>
+<p class="note">说明：横轴为历史运行日期。价格中位数反映市场整体贵贱；双低&lt;130 标的数量反映可选机会多少。数量越多，市场越便宜。</p>
+</div>
+
+<div class="section"><h2>安全双低候选（AA-及以上 · 规模2~30亿 · 价≤130）Top 20</h2>
+<p class="sub">入选条件：评级 ≥ AA-、规模 2~30 亿、价格 ≤ 130 元，按双低值由低到高排。「债底」为偏贵表示当前价已高于剩余本息锚的 105%，安全边际不足。</p>
+<table><thead><tr><th>代码</th><th>名称</th><th class="th-num">价格</th><th class="th-num">双低值</th><th class="th-num">溢价率</th><th>评级</th><th class="th-num">规模(亿)</th><th>债底</th></tr></thead>
+<tbody><tr><td>127103</td><td>东南转债</td><td class='num'>91.09</td><td class='num'>120.0</td><td class='num'>28.9%</td><td>AA</td><td class='num'>20.0</td><td><span class='tag-dim'>—</span></td></tr><tr><td>110095</td><td>双良转债</td><td class='num'>96.89</td><td class='num'>121.3</td><td class='num'>24.4%</td><td>AA-</td><td class='num'>26.0</td><td><span class='tag-dim'>—</span></td></tr><tr><td>113631</td><td>皖天转债</td><td class='num'>125.12</td><td class='num'>128.1</td><td class='num'>3.0%</td><td>AA+</td><td class='num'>9.3</td><td><span class='tag-warn'>偏贵</span></td></tr><tr><td>113058</td><td>友发转债</td><td class='num'>113.81</td><td class='num'>130.5</td><td class='num'>16.7%</td><td>AA</td><td class='num'>20.0</td><td><span class='tag-dim'>—</span></td></tr><tr><td>113054</td><td>绿动转债</td><td class='num'>115.65</td><td class='num'>133.4</td><td class='num'>17.7%</td><td>AA+</td><td class='num'>23.6</td><td><span class='tag-warn'>偏贵</span></td></tr><tr><td>127046</td><td>百润转债</td><td class='num'>116.30</td><td class='num'>135.9</td><td class='num'>19.6%</td><td>AA</td><td class='num'>11.3</td><td><span class='tag-warn'>偏贵</span></td></tr><tr><td>127050</td><td>麒麟转债</td><td class='num'>124.91</td><td class='num'>137.8</td><td class='num'>12.9%</td><td>AA</td><td class='num'>22.0</td><td><span class='tag-warn'>偏贵</span></td></tr><tr><td>113051</td><td>节能转债</td><td class='num'>110.13</td><td class='num'>138.0</td><td class='num'>27.9%</td><td>AAA</td><td class='num'>30.0</td><td><span class='tag-dim'>—</span></td></tr><tr><td>123150</td><td>九强转债</td><td class='num'>128.00</td><td class='num'>139.6</td><td class='num'>11.6%</td><td>AA-</td><td class='num'>11.4</td><td><span class='tag-warn'>偏贵</span></td></tr><tr><td>111017</td><td>蓝天转债</td><td class='num'>116.23</td><td class='num'>144.7</td><td class='num'>28.5%</td><td>AA</td><td class='num'>8.7</td><td><span class='tag-dim'>—</span></td></tr><tr><td>110084</td><td>贵燃转债</td><td class='num'>120.52</td><td class='num'>146.1</td><td class='num'>25.6%</td><td>AA</td><td class='num'>10.0</td><td><span class='tag-warn'>偏贵</span></td></tr><tr><td>127084</td><td>柳工转2</td><td class='num'>130.00</td><td class='num'>146.2</td><td class='num'>16.2%</td><td>AAA</td><td class='num'>30.0</td><td><span class='tag-warn'>偏贵</span></td></tr><tr><td>123149</td><td>通裕转债</td><td class='num'>113.55</td><td class='num'>147.3</td><td class='num'>33.8%</td><td>AA</td><td class='num'>14.8</td><td><span class='tag-dim'>—</span></td></tr><tr><td>111002</td><td>特纸转债</td><td class='num'>115.24</td><td class='num'>148.9</td><td class='num'>33.6%</td><td>AA</td><td class='num'>6.7</td><td><span class='tag-dim'>—</span></td></tr><tr><td>113066</td><td>平煤转债</td><td class='num'>126.02</td><td class='num'>149.2</td><td class='num'>23.2%</td><td>AAA</td><td class='num'>29.0</td><td><span class='tag-warn'>偏贵</span></td></tr><tr><td>110098</td><td>南药转债</td><td class='num'>126.89</td><td class='num'>149.7</td><td class='num'>22.9%</td><td>AA+</td><td class='num'>10.8</td><td><span class='tag-warn'>偏贵</span></td></tr><tr><td>113070</td><td>渝水转债</td><td class='num'>117.22</td><td class='num'>150.5</td><td class='num'>33.3%</td><td>AAA</td><td class='num'>19.0</td><td><span class='tag-warn'>偏贵</span></td></tr><tr><td>113067</td><td>燃23转债</td><td class='num'>119.87</td><td class='num'>151.2</td><td class='num'>31.3%</td><td>AAA</td><td class='num'>30.0</td><td><span class='tag-warn'>偏贵</span></td></tr><tr><td>127082</td><td>亚科转债</td><td class='num'>118.70</td><td class='num'>152.9</td><td class='num'>34.2%</td><td>AA</td><td class='num'>11.6</td><td><span class='tag-dim'>—</span></td></tr><tr><td>123183</td><td>海顺转债</td><td class='num'>126.20</td><td class='num'>154.1</td><td class='num'>27.9%</td><td>AA-</td><td class='num'>6.3</td><td><span class='tag-warn'>偏贵</span></td></tr></tbody></table></div>
+
+<div class="section"><h2>强赎关注区（价≥130）Top 10</h2>
+<p class="note">⚠️ 这里是「高价高溢价的妖债/强赎博弈区」：价格远超 130、股性极强，正股回调时跌幅可能很大；<strong>非买入清单</strong>，仅作风险警示与观察。</p>
+<table><thead><tr><th>代码</th><th>名称</th><th class="th-num">价格</th><th class="th-num">溢价率</th><th class="th-num">双低值</th><th>评级</th></tr></thead>
+<tbody><tr><td>111012</td><td>福新转债</td><td class='num'>786.16</td><td class='num'>57.8%</td><td class='num'>844.0</td><td>A+</td></tr><tr><td>123118</td><td>惠城转债</td><td class='num'>425.00</td><td class='num'>79.9%</td><td class='num'>504.9</td><td>A+</td></tr><tr><td>118030</td><td>睿创转债</td><td class='num'>379.46</td><td class='num'>17.7%</td><td class='num'>397.2</td><td>AA</td></tr><tr><td>123241</td><td>欧通转债</td><td class='num'>378.80</td><td class='num'>31.0%</td><td class='num'>409.8</td><td>AA-</td></tr><tr><td>123273</td><td>三江转债</td><td class='num'>341.94</td><td class='num'>388.0%</td><td class='num'>730.0</td><td>A+</td></tr><tr><td>127037</td><td>银轮转债</td><td class='num'>312.60</td><td class='num'>18.4%</td><td class='num'>331.0</td><td>AA</td></tr><tr><td>123255</td><td>鼎龙转债</td><td class='num'>303.50</td><td class='num'>35.5%</td><td class='num'>338.9</td><td>AA</td></tr><tr><td>118051</td><td>皓元转债</td><td class='num'>257.94</td><td class='num'>19.8%</td><td class='num'>277.8</td><td>AA-</td></tr><tr><td>118058</td><td>微导转债</td><td class='num'>256.38</td><td class='num'>29.1%</td><td class='num'>285.4</td><td>AAsti</td></tr><tr><td>123176</td><td>精测转2</td><td class='num'>254.68</td><td class='num'>23.1%</td><td class='num'>277.8</td><td>AA-sti</td></tr></tbody></table></div>
+
+<footer>数据来源：东方财富 · 仅为量化筛选，不构成投资建议<br>
+策略：双低+安全债底+评级/规模过滤+估值水位总开关 · 自用研究</footer>
+</body></html>
